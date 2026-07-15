@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asonye Olileanya Eberenna | IT & Cybersecurity Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border-color: #334155;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 2rem 2rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        header p {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-top: 0;
+        }
+
+        .social-links {
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            margin: 0 10px;
+            padding: 8px 16px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+            display: inline-block;
+        }
+
+        .social-links a:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+            background-color: rgba(56, 189, 248, 0.05);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 4rem;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            color: var(--accent-color);
+            font-size: 1.5rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .skill-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .skill-card h3 {
+            margin-top: 0;
+            color: var(--text-primary);
+            font-size: 1.1rem;
+        }
+
+        .skill-card ul {
+            padding-left: 1.2rem;
+            margin-bottom: 0;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            position: relative;
+        }
+
+        .project-badge {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background-color: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: var(--text-primary);
+            font-size: 1.3rem;
+        }
+
+        .project-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: opacity 0.3s;
+            margin-top: 1rem;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .experience-timeline {
+            margin-top: 2rem;
+        }
+
+        .timeline-item {
+            border-left: 2px solid var(--border-color);
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 2.5rem;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -6px;
+            top: 6px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--accent-color);
+        }
+
+        .timeline-item h3 {
+            margin: 0;
+            font-size: 1.2rem;
+            color: var(--text-primary);
+        }
+
+        .company {
+            color: var(--accent-color);
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin: 0.2rem 0;
+        }
+
+        .date {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .timeline-item ul {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            padding-left: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--border-color);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Asonye Olileanya Eberenna</h1>
+        <p>IT Systems & Network Administrator • Defensive Security Specialist</p>
+        <div class="social-links">
+            <a href="https://linkedin.com/in/AsonyeCyberSec" target="_blank">LinkedIn</a>
+            <a href="https://github.com/Asonye334" target="_blank">GitHub</a>
+            <a href="mailto:iheolly@gmail.com">Email</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Performance-driven IT Systems & Network Administrator and Cybersecurity Specialist with a proven track record of orchestrating resilient technical environments across healthcare, retail, and technology sectors. Expert at bridging the gap between core network administration and proactive security operations—ensuring zero operational downtime, seamless data integrity, and mitigation of threats like ransomware and data exfiltration.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Stack & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Identity & Access Control</h3>
+                    <ul>
+                        <li>Microsoft Active Directory (AD)</li>
+                        <li>Azure AD / Entra ID</li>
+                        <li>Group Policy Objects (GPOs)</li>
+                        <li>Least Privilege Enforcement</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Defensive Security & Audit</h3>
+                    <ul>
+                        <li>Nessus Professional & OpenVAS</li>
+                        <li>Wazuh & Splunk SIEM</li>
+                        <li>Wireshark & Packet Inspection</li>
+                        <li>Vulnerability Management</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Infrastructure & Resilience</h3>
+                    <ul>
+                        <li>Windows & Linux Server</li>
+                        <li>Veeam Backup & Disaster Recovery</li>
+                        <li>VMware, Hyper-V, & VirtualBox</li>
+                        <li>Docker & Portainer Labs</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="project-card">
+                <span class="project-badge">Active Build</span>
+                <h3>AI Security & Threat Mitigation Laboratory</h3>
+                <p>A structured, hands-on repository mapping out threat modeling, vulnerability testing, and defensive risk-mitigation frameworks for enterprise AI environments. Includes host-level hardening, trust boundaries, and alignment with the NIST AI RMF and OWASP standards.</p>
+                <a href="https://github.com/Asonye334/AI-Security-Journey" class="btn-primary" target="_blank">View Lab on GitHub</a>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <h3>Remote Systems & Infrastructure Administrator</h3>
+                    <div class="company">Vanguard Tech Solutions (UK/Nigeria Hub)</div>
+                    <div class="date">2025 - Present</div>
+                    <ul>
+                        <li>Administer cloud-hybrid identity frameworks using Microsoft Entra ID and Active Directory, securing 150+ distributed endpoints.</li>
+                        <li>Manage MDM compliance using Microsoft Intune, deploying strict configuration baselines and patch enforcement policies.</li>
+                        <li>Oversee automated backup operations using Veeam Backup & Replication to guarantee business continuity.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Remote Infrastructure Security Engineer</h3>
+                    <div class="company">Apex Cyber Defense</div>
+                    <div class="date">2024 - 2025</div>
+                    <ul>
+                        <li>Conducted vulnerability management campaigns using Nessus Professional, analyzing networks for flaws and unauthorized systems.</li>
+                        <li>Hardened Linux and Windows Server environments, reducing host attack surfaces against credential stuffing and lateral movement.</li>
+                        <li>Monitored SIEM logs (Wazuh/Splunk) to isolate rogue endpoints and anomalous traffic patterns.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Cybersecurity Lead & Technical Instructor</h3>
+                    <div class="company">Wedigraf Technologies</div>
+                    <div class="date">2026</div>
+                    <ul>
+                        <li>Designed and deployed virtualized infrastructure and traffic monitoring simulation labs using VMware and Kali Linux.</li>
+                        <li>Instructed 100+ professionals on practical implementation of IAM standards, network security, and host-level hardening.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Asonye Olileanya Eberenna. Built with GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
